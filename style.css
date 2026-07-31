@@ -1,0 +1,94 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background-color: #eee5e5;
+}
+
+input {
+  border-radius: 5px;
+  padding: 10px;
+  margin: auto;
+}
+
+button {
+  padding: 10px;
+  margin: 10px;
+}
+
+.allsignal {
+  display: flex;
+  text-align: center;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+.signal {
+  background-color: black;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.signal div {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin: 7px;
+  opacity: 0.2;
+}
+
+.signal div.active {
+  opacity: 1;
+}
+
+.red {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  background: red;
+}
+
+.yellow {
+  background: yellow;
+}
+
+.green {
+  background: green;
+}
+
+
+.arrows {
+  position: relative;
+  height: 100px;
+  width: 100px;
+}
+
+.arrows span {
+  position: absolute;
+  font-size: 30px;
+  color: #4083e1;
+  opacity: 0.5;
+}
+
+.arrows span.active {
+  opacity: 1;
+}
+
+.arrow-up {
+  top: 0;
+  left: 30px;
+}
+
+.arrow-left {
+  top: 30px;
+  left: 0;
+}
+
+.arrow-right {
+  top: 30px;
+  right: 10;
+}
+
+.arrow-down {
+  bottom: 0;
+  left: 30px;
+}

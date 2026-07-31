@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Traffic Signal</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+     <script src="script.js"></script>
+    <h1>Trafic Signal</h1>
+    <p>4-way traffic signal</p>
+
+    <input type="text" id="timeinput" placeholder="Enter Time" min="4" />
+    <button type="button" onclick="starttimer()">Start</button>
+        
+    <div class="allsignal">
+      <div>
+        <div>North</div>  
+        <h2 id="timer1">0</h2>  
+        <div class="signal">
+          <div  class="red" id="red1"></div>
+          <div class="yellow" id="yellow1"></div>
+          <div class="green" id="green1"></div>
+        </div>
+        <div class="arrows" id="arrows1">
+               <span class="arrow-up">↑</span>
+               <span class="arrow-left">←</span>
+               <span class="arrow-right">→</span>
+               <span class="arrow-down">↓</span>
+          </div>
+      </div>
+
+      <div>
+        <div>East</div>
+        <h2 id="timer2">0</h2>
+        <div class="signal">
+          <div class="red" id="red2"></div>
+          <div class="yellow" id="yellow2"></div>
+          <div class="green" id="green2"></div>
+        </div>
+         <div class="arrows" id="arrows2">
+               <span class="arrow-up">↑</span>
+               <span class="arrow-left">←</span>
+               <span class="arrow-right">→</span>
+               <span class="arrow-down">↓</span>
+          </div>
+      </div>
+
+      <div>
+        <div>South</div>
+        <h2 id="timer3">0</h2>
+        <div class="signal">
+          <div class="red" id="red3"></div>
+          <div class="yellow" id="yellow3"></div>
+          <div class="green" id="green3"></div>
+        </div>
+         <div class="arrows" id="arrows3">
+               <span class="arrow-up">↑</span>
+               <span class="arrow-left">←</span>
+               <span class="arrow-right">→</span>
+               <span class="arrow-down">↓</span>
+          </div>
+      </div>
+
+      <div>
+        <div>West</div>
+        <h2 id="timer4">0</h2>
+        <div class="signal">
+          <div class="red" id="red4"></div>
+          <div class="yellow" id="yellow4"></div>
+          <div class="green" id="green4"></div>
+        </div>
+         <div class="arrows" id="arrows4">
+                 <span class="arrow-up">↑</span>
+                 <span class="arrow-left">←</span>
+                 <span class="arrow-right">→</span>
+                 <span class="arrow-down">↓</span>
+          </div>
+      </div>
+    </div>
+   
+  </body>
+</html>
